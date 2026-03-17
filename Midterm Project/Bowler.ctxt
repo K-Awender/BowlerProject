@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=Bowler
+comment0.text=\r\n\ @author\ (Korbin\ Awender)\r\n\ @version\ (2/27/2026)\r\n
+comment1.params=bowlerNumber\ score1\ score2\ score3
+comment1.target=Bowler(int,\ int,\ int,\ int)
+comment10.params=
+comment10.target=double\ getAverage()
+comment11.params=
+comment11.target=int\ getSeriesTotal()
+comment2.params=
+comment2.target=int\ getBowlerNumber()
+comment3.params=
+comment3.target=int\ getScore1()
+comment4.params=
+comment4.target=int\ getScore2()
+comment5.params=
+comment5.target=int\ getScore3()
+comment6.params=bowlerNumber
+comment6.target=void\ setBowlerNumber(int)
+comment7.params=score1
+comment7.target=void\ setScore1(int)
+comment8.params=score2
+comment8.target=void\ setScore2(int)
+comment9.params=score3
+comment9.target=void\ setScore3(int)
+numComments=12
